@@ -1,6 +1,7 @@
 #pragma once
 
 #include "dansandu/journey/exception.hpp"
+#include "dansandu/service_runner/library_export.hpp"
 
 #include <memory>
 #include <string>
@@ -14,7 +15,7 @@ public:
     using WideException::WideException;
 };
 
-class PRALINE_EXPORT DynamicLibrary
+class DANSANDU_SERVICE_RUNNER_EXPORT DynamicLibrary
 {
 public:
     DynamicLibrary(const DynamicLibrary&) = delete;

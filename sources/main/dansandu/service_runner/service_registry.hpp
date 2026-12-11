@@ -1,6 +1,7 @@
 #pragma once
 
 #include "dansandu/journey/macro.hpp"
+#include "dansandu/service_runner/library_export.hpp"
 
 #include <map>
 #include <mutex>
@@ -10,7 +11,7 @@
 namespace dansandu::service_runner::service_registry
 {
 
-class PRALINE_EXPORT ServiceRegistry
+class DANSANDU_SERVICE_RUNNER_EXPORT ServiceRegistry
 {
 public:
     ServiceRegistry(const ServiceRegistry&) = delete;
